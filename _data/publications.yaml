@@ -8,6 +8,7 @@ papers:
     code: "https://github.com/seunghyuns98/ReScene"
     selected: y
   - title: "[P2] Epsilon Tilde: Does Initial Noise Induce Directional Bias in Vision-Language-Action Models?"
+    widget: epsilontilde
     authors: "<a href=https://scholar.google.com/citations?user=aIBYpJ4AAAAJ&hl=ko>Junmyeong Lee</a>, <a href=https://scholar.google.com/citations?user=li5M6YkAAAAJ&hl=ko>Dongmin Shin</a>, <b>Wooseok Jeon</b>, <a href=https://jungyu0413.github.io/>JunGyu Lee</a>, <a href=https://www.seunghyunshin.com>Seunghyun Shin</a>, <a href=https://sites.google.com/site/hgjeoncv/home>Hae-Gon Jeon</a>"
     venue1: "arXiv preprint"
     paper_pdf: "https://arxiv.org/abs/2611.33816"
