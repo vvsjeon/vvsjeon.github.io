@@ -1,5 +1,6 @@
 papers:
   - title: "[P3] ReScene: Editable Cinematic Transfer from a Reference Scene"
+    widget: rescene
     authors: "<a href=https://www.seunghyunshin.com>Seunghyun Shin</a>, <a href=https://scholar.google.com/citations?user=gA4sNvcAAAAJ&hl=ko&oi=ao>Sangeyl Lee</a>, <a href=https://shoxedqbbb.github.io>Seungho Park</a>, <b>Wooseok Jeon</b>, <a href=https://sites.google.com/site/hgjeoncv/home>Hae-Gon Jeon</a>"
     venue1: "arXiv preprint"
     paper_pdf: "https://arxiv.org/abs/2612.23980"
