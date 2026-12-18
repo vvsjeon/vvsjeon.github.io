@@ -1,15 +1,29 @@
 papers:
-  - title: "[P2] WARP-VLA: Wrist-Camera Adaptation for View-Robust Policy Execution in Vision-Language-Action Models"
+  - title: "[P3] ReScene: Editable Cinematic Transfer from a Reference Scene"
+    authors: "<a href=https://www.seunghyunshin.com>Seunghyun Shin</a>, <a href=https://scholar.google.com/citations?user=gA4sNvcAAAAJ&hl=ko&oi=ao>Sangeyl Lee</a>, <a href=https://shoxedqbbb.github.io>Seungho Park</a>, <b>Wooseok Jeon</b>, <a href=https://sites.google.com/site/hgjeoncv/home>Hae-Gon Jeon</a>"
+    venue1: "arXiv preprint"
+    paper_pdf: "https://arxiv.org/abs/2612.23980"
+    project_page: "https://seunghyuns98.github.io/ReScene/"
+    code: "https://github.com/seunghyuns98/ReScene"
+    selected: y
+  - title: "[P2] Epsilon Tilde: Does Initial Noise Induce Directional Bias in Vision-Language-Action Models?"
+    authors: "<a href=https://scholar.google.com/citations?user=aIBYpJ4AAAAJ&hl=ko>Junmyeong Lee</a>, <a href=https://scholar.google.com/citations?user=li5M6YkAAAAJ&hl=ko>Dongmin Shin</a>, <b>Wooseok Jeon</b>, <a href=https://jungyu0413.github.io/>JunGyu Lee</a>, <a href=https://www.seunghyunshin.com>Seunghyun Shin</a>, <a href=https://sites.google.com/site/hgjeoncv/home>Hae-Gon Jeon</a>"
+    venue1: "arXiv preprint"
+    paper_pdf: "https://arxiv.org/abs/2611.33816"
+    project_page: "https://june65.github.io/Epsilon-Tilde/"
+    code: "https://github.com/june65/Epsilon-Tilde"
+    selected: y
+  - title: "[P1] WARP-VLA: Wrist-Camera Adaptation for View-Robust Policy Execution in Vision-Language-Action Models"
     widget: warpvla
     authors: "<a href=https://scholar.google.com/citations?user=aIBYpJ4AAAAJ&hl=ko>Junmyeong Lee</a><sup style='position: relative; top: 7px; font-size: 1.9em;'>*</sup>, <a href=https://scholar.google.com/citations?user=li5M6YkAAAAJ&hl=ko>Dongmin Shin</a><sup style='position: relative; top: 7px; font-size: 1.9em;'>*</sup>, <a href=https://mingyupark.com/>Min-Gyu Park</a>, <b>Wooseok Jeon</b>, <a href=https://scholar.google.com/citations?user=vI1clmUAAAAJ&hl=ko>Inho Chang</a>, <a href=https://sites.google.com/site/hgjeoncv/home>Hae-Gon Jeon</a>"
     venue1: "arXiv preprint"
     paper_pdf: "https://arxiv.org/abs/2610.11508"
     project_page: "https://june65.github.io/WARP-VLA/"
     selected: y
-  - title: "[P1] WeLike2Party! In-Context Motion Transfer for Multi-Human Image Animation"
+  - title: "[C4] WeLike2Party! In-Context Motion Transfer for Multi-Human Image Animation"
     widget: welike2party
     authors: "<a href=https://scholar.google.com/citations?user=gA4sNvcAAAAJ&hl=ko&oi=ao>Sangeyl Lee</a>, <a href=https://www.seunghyunshin.com>Seunghyun Shin</a>, <a href=https://shoxedqbbb.github.io>Seungho Park</a>, <b>Wooseok Jeon</b>, <a href=https://sites.google.com/site/hgjeoncv/home>Hae-Gon Jeon</a>"
-    venue1: "arXiv preprint"
+    venue1: "International Conference on Learning Representations (ICLR), 2027"
     paper_pdf: "https://arxiv.org/abs/2609.36937"
     project_page: "https://wl2p-video.github.io/"
     # code:
